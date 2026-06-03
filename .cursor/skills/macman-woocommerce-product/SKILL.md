@@ -18,10 +18,10 @@ Playbook for **product title and description** on [macman.ae](https://macman.ae)
 2. For **FTP / theme / plugin / server files**, read **[ftp.md](ftp.md)**.
 3. For **Elementor page/section/layout changes**, use the **`elementor-builder`** skill (see below)—do not improvise Elementor JSON or widget structure without it.
 4. If an example helps, read **[examples.md](examples.md)**.
-4. Research the real product (specs, compatibility) before writing—do not invent numbers.
-5. Save draft JSON (e.g. `content-<slug>.json`) before updating live unless the user says push immediately.
-6. After live updates, note changes in the repo **CHANGELOG.md** (skill folder) if you changed the rules.
-7. Read **[skill-maintenance.md](skill-maintenance.md)** — follow the **ask → update → GitHub → sync** flow when major reusable learnings appear.
+5. Research the real product (specs, compatibility) before writing—do not invent numbers.
+6. Save draft JSON (e.g. `content-<slug>.json`) before updating live unless the user says push immediately.
+7. After live updates, note changes in the repo **CHANGELOG.md** (skill folder) if you changed the rules.
+8. Read **[skill-maintenance.md](skill-maintenance.md)** — follow the **ask → update → GitHub → sync** flow when major reusable learnings appear.
 
 ## Skill maintenance (ask before saving permanently)
 
