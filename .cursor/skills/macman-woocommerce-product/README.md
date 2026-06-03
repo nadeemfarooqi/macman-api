@@ -7,7 +7,7 @@ SEO-focused WooCommerce product copy for **MacMan Dubai** (macman.ae). Works in 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USER/macman-api.git
+git clone https://github.com/nadeemfarooqi/macman-api.git
 cd macman-api
 ```
 
