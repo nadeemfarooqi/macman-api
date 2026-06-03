@@ -1,11 +1,11 @@
 ---
 name: macman-woocommerce-product
 description: >-
-  Manages MacMan Dubai (macman.ae) WooCommerce products (SEO titles/descriptions
-  via REST API) and site files via FTP when theme/plugin/server edits are needed.
-  Use for product copy, specs-table HTML, WooCommerce updates, or FTP file changes
-  on macman.ae.
-version: "1.2.0"
+  Manages MacMan Dubai (macman.ae): WooCommerce products (SEO copy via REST API),
+  FTP for theme/plugin files, and Elementor page builds via elementor-builder skill.
+  Use for product copy, specs-table HTML, WooCommerce updates, FTP edits, or
+  Elementor page/section changes on macman.ae.
+version: "1.3.0"
 ---
 
 # MacMan WooCommerce Product Content
@@ -16,7 +16,8 @@ Playbook for **product title and description** on [macman.ae](https://macman.ae)
 
 1. Read **[reference.md](reference.md)** for field rules, HTML structure, and API notes.
 2. For **FTP / theme / plugin / server files**, read **[ftp.md](ftp.md)**.
-3. If an example helps, read **[examples.md](examples.md)**.
+3. For **Elementor page/section/layout changes**, use the **`elementor-builder`** skill (see below)—do not improvise Elementor JSON or widget structure without it.
+4. If an example helps, read **[examples.md](examples.md)**.
 4. Research the real product (specs, compatibility) before writing—do not invent numbers.
 5. Save draft JSON (e.g. `content-<slug>.json`) before updating live unless the user says push immediately.
 6. After live updates, note changes in the repo **CHANGELOG.md** (skill folder) if you changed the rules.
@@ -81,6 +82,25 @@ Use this order:
 - Credentials: `FTP_HOST`, `FTP_USER`, `FTP_PASS`, `FTP_PORT`, `FTP_ROOT` in `.env`.
 - CLI: `node src/cli-ftp.js list | get | put` — see **[ftp.md](ftp.md)**.
 - Download before edit; upload minimal diffs; prefer WooCommerce API for product data.
+
+## Elementor page changes (required)
+
+When the user asks to **change, build, or fix a page in Elementor** (layout, sections, widgets, templates, `_elementor_data`, Hello Elementor child theme, migration scripts):
+
+1. **Use the `elementor-builder` skill** — read its `SKILL.md` and follow its workflow (eb.php helpers, container/widget patterns, gotchas, browser verification).
+2. Invoke explicitly if needed: `/elementor-builder` or attach that skill.
+3. **Do not** hand-edit `_elementor_data` JSON or patch Elementor markup without those patterns.
+4. **Do not** use the WooCommerce API for Elementor layout work; **do not** use raw FTP for `_elementor_data` unless `elementor-builder` directs it (e.g. child theme CSS, migration PHP at site root).
+
+### MacMan routing (which tool when)
+
+| User request | Use |
+|--------------|-----|
+| Product title, description, price (WooCommerce) | **WooCommerce API** (`src/woo.js`) |
+| Elementor page, section, template, widget layout | **`elementor-builder` skill** |
+| Theme CSS/JS, `functions.php`, non-Elementor PHP | **FTP** (`src/ftp.js`) + skill `ftp.md` |
+
+If the task spans both (e.g. new landing page + product links), start with **elementor-builder** for the page, then WooCommerce API for products.
 
 ## Output checklist
 

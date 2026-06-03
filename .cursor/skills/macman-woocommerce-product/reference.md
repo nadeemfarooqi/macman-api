@@ -45,6 +45,11 @@ Theme/CSS can target `.specs-table` for borders, spacing, and mobile layout.
 
 Product slug = last segment of `/product/<slug>/` URL.
 
+## Elementor
+
+- Page/section/layout work → **`elementor-builder` skill** (not this skill’s product copy rules).
+- Skill path (personal): `~/.claude/skills/elementor-builder/` or `~/.cursor/skills/elementor-builder/` if installed.
+
 ## FTP (macman-api)
 
 - Config: `src/ftp.js` (reads `FTP_*` from `.env`)
