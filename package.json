@@ -7,10 +7,12 @@
     "products": "node src/cli-products.js",
     "get": "node src/cli-products.js get",
     "update": "node src/cli-products.js update",
-    "create": "node src/cli-products.js create"
+    "create": "node src/cli-products.js create",
+    "ftp": "node src/cli-ftp.js"
   },
   "dependencies": {
     "@woocommerce/woocommerce-rest-api": "^1.0.1",
+    "basic-ftp": "^5.0.5",
     "dotenv": "^16.3.1"
   }
 }

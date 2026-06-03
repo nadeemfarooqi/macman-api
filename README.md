@@ -63,13 +63,25 @@ See `examples/update-product-from-data.js` for batch updates and updating by SKU
 Common fields: `name`, `slug`, `description`, `short_description`, `regular_price`, `sale_price`, `sku`, `manage_stock`, `stock_quantity`, `categories`, `images`, `attributes`, `status` (`draft`/`publish`).  
 Full reference: [WooCommerce REST API – Products](https://woocommerce.github.io/woocommerce-rest-api-docs/#products).
 
-## Agent Skill (product copy + SEO)
+## Agent Skill (product copy + SEO + FTP)
 
-Reusable rules for MacMan product titles and descriptions:
+Reusable rules for MacMan product titles, descriptions, and FTP file edits:
 
 - **Path:** `.cursor/skills/macman-woocommerce-product/`
+- **FTP details:** [ftp.md](.cursor/skills/macman-woocommerce-product/ftp.md) (credentials in `.env` only)
 - **Install / updates for Claude:** see [skill README](.cursor/skills/macman-woocommerce-product/README.md)
 - **Sync after `git pull`:** `powershell -File scripts/sync-skill.ps1`
+
+## FTP CLI
+
+Credentials in `.env` (`FTP_HOST`, `FTP_USER`, `FTP_PASS`, `FTP_PORT`, `FTP_ROOT`):
+
+```bash
+npm run ftp list
+npm run ftp list wp-content/themes
+node src/cli-ftp.js get wp-content/themes/mytheme/style.css ./style.css
+node src/cli-ftp.js put ./style.css wp-content/themes/mytheme/style.css
+```
 
 ## Security
 

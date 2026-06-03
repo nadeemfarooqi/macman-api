@@ -82,6 +82,7 @@ From repo root after pull:
 | File | Purpose |
 |------|---------|
 | `SKILL.md` | Main instructions (required) |
+| `skill-maintenance.md` | When/how to ask user to persist learnings + GitHub sync |
 | `reference.md` | Field rules, HTML, API |
 | `examples.md` | Before/after samples |
 | `CHANGELOG.md` | Version history |

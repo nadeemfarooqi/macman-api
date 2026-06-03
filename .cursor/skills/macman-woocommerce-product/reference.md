@@ -45,8 +45,16 @@ Theme/CSS can target `.specs-table` for borders, spacing, and mobile layout.
 
 Product slug = last segment of `/product/<slug>/` URL.
 
+## FTP (macman-api)
+
+- Config: `src/ftp.js` (reads `FTP_*` from `.env`)
+- CLI: `node src/cli-ftp.js list | get | put`
+- Full playbook: **[ftp.md](ftp.md)**
+
 ## Versioning this skill
 
 - Bump `version` in `SKILL.md` frontmatter when rules change.
 - Add a line to `CHANGELOG.md` in this folder.
+- **Ask the user** before capturing major reusable learnings — see **[skill-maintenance.md](skill-maintenance.md)**.
+- After user approves: commit, push to `https://github.com/nadeemfarooqi/macman-api`, run `scripts/sync-skill.ps1`.
 - Consumers: `git pull` in the repo, then re-sync to `~/.cursor/skills/` or `~/.claude/skills/` (see [README.md](README.md)).
