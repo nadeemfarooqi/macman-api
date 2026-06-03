@@ -1,0 +1,16 @@
+{
+  "name": "macman-api",
+  "version": "1.0.0",
+  "description": "Read and write WooCommerce product details for macman.ae",
+  "main": "src/woo.js",
+  "scripts": {
+    "products": "node src/cli-products.js",
+    "get": "node src/cli-products.js get",
+    "update": "node src/cli-products.js update",
+    "create": "node src/cli-products.js create"
+  },
+  "dependencies": {
+    "@woocommerce/woocommerce-rest-api": "^1.0.1",
+    "dotenv": "^16.3.1"
+  }
+}
