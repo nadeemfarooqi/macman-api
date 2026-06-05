@@ -45,6 +45,12 @@ Theme/CSS can target `.specs-table` for borders, spacing, and mobile layout.
 
 Product slug = last segment of `/product/<slug>/` URL.
 
+## Display assemblies (used MacBook screens)
+
+- **Required:** **[display-assembly-template.md](display-assembly-template.md)**
+- Reference product: [A2141 listing](https://macman.ae/product/original-macbook-pro-16-inch-2019-a2141-used-retina-display-assembly-screen-replacement/)
+- Repo example JSON: `content-a1502-screen-silver.json`
+
 ## Elementor
 
 - Page/section/layout work → **`elementor-builder` skill** (not this skill’s product copy rules).

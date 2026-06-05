@@ -1,0 +1,93 @@
+{
+  "name": "Original MacBook Pro 16-inch (2019) A2141 (Used) - Retina Display Assembly Screen Replacement",
+  "short_description": "<p>Pre-Owned original Retina display assembly for MacBook Pro 16-inch A2141 (2019).<br />\nComplete LCD top lid with panel, backlight, and housing for proper fit.</p>\n<p><b>Note: </b> That is 100% genuine screen, pulled out from other device(Used &#8211; mint condition)</p>\n",
+  "description": "<p>This is an original used (pulled-out) Retina display assembly designed for the MacBook Pro 16-inch A2141 (2019). It is a complete top lid unit that includes the LCD panel, LED backlight, front glass, and integrated camera — ready for direct replacement.</p>\n<p>The MacBook Pro 16″ A2141 uses a high-resolution 3072×1920 Retina IPS display with glossy finish. This full assembly replacement is required when the screen is cracked, showing vertical/horizontal lines, backlight issues, or other display failures. Due to the laminated construction of the Retina panel, individual layer replacement is not feasible. :contentReference[oaicite:2]{index=2}</p>\n<p>As an original part, this unit ensures correct alignment, connector compatibility, and visual performance consistent with Apple’s specifications. Installation should be performed by a trained technician due to the compact internal design of the MacBook Pro.</p>\n<p>This replacement is suitable for 2019 A2141 models that share the same display design and mounting points. :contentReference[oaicite:3]{index=3}</p>\n<h3>Compatibility</h3>\n<ul>\n<li>MacBook Pro 16-inch (2019) – Model A2141</li>\n<li>Retina display models with FaceTime HD camera</li>\n<li>Intel-based MacBook Pro only</li>\n</ul>\n<h3>Not Compatible With</h3>\n<ul>\n<li>MacBook Pro 13-inch models (A1706 / A1708 / A1989)</li>\n<li>MacBook Pro 15-inch (A1990)</li>\n<li>MacBook Pro 16-inch (newer models, e.g., A2141 variants beyond 2019)</li>\n<li>MacBook Air models</li>\n<li>Apple Silicon MacBooks (M-series)</li>\n<li>Individual LCD panels only (this is full assembly)</li>\n</ul>\n<h3>Technical Specifications</h3>\n<table class=\"specs-table\">\n<tr>\n<td>Product Type</td>\n<td>Retina Display Assembly (Full Top Lid)</td>\n</tr>\n<tr>\n<td>Model Compatibility</td>\n<td>A2141 (2019)</td>\n</tr>\n<tr>\n<td>Screen Size</td>\n<td>16.0-inch</td>\n</tr>\n<tr>\n<td>Native Resolution</td>\n<td>3072 × 1920 (Retina)</td>\n</tr>\n<tr>\n<td>Display Technology</td>\n<td>IPS LCD with LED Backlight</td>\n</tr>\n<tr>\n<td>Finish</td>\n<td>Glossy</td>\n</tr>\n<tr>\n<td>Condition</td>\n<td>Original Used (Pulled Out)</td>\n</tr>\n</table>\n",
+  "attributes": [
+    {
+      "id": 2,
+      "name": "Color",
+      "slug": "pa_color",
+      "position": 0,
+      "visible": true,
+      "variation": true,
+      "options": [
+        "Space Grey"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "display",
+      "slug": "pa_display",
+      "position": 0,
+      "visible": true,
+      "variation": false,
+      "options": [
+        "16\""
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Condition",
+      "slug": "pa_condition",
+      "position": 0,
+      "visible": true,
+      "variation": false,
+      "options": [
+        "Used"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Brand",
+      "slug": "pa_brand",
+      "position": 0,
+      "visible": true,
+      "variation": false,
+      "options": [
+        "Apple"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 39,
+      "name": "Display Panel &amp; Screens",
+      "slug": "display-panel-screens"
+    },
+    {
+      "id": 27,
+      "name": "Parts &amp; Components",
+      "slug": "parts-components"
+    }
+  ],
+  "type": "variable",
+  "sku": "2766",
+  "regular_price": "",
+  "meta_data": [
+    {
+      "id": 2510,
+      "key": "serial_no",
+      "value": ""
+    },
+    {
+      "id": 2512,
+      "key": "rehub_views_day",
+      "value": ""
+    },
+    {
+      "id": 2513,
+      "key": "rehub_views_mon",
+      "value": ""
+    },
+    {
+      "id": 2514,
+      "key": "rehub_views_year",
+      "value": ""
+    },
+    {
+      "id": 2515,
+      "key": "rehub_views",
+      "value": ""
+    }
+  ]
+}

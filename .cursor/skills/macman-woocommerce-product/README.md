@@ -82,6 +82,7 @@ From repo root after pull:
 | File | Purpose |
 |------|---------|
 | `SKILL.md` | Main instructions (required) |
+| `display-assembly-template.md` | Used MacBook Retina screen listings (A2141 format) |
 | `skill-maintenance.md` | When/how to ask user to persist learnings + GitHub sync |
 | `reference.md` | Field rules, HTML, API |
 | `examples.md` | Before/after samples |

@@ -1,0 +1,42 @@
+{
+  "name": "Original Screen For MacBook Pro 13-inch 2018 A1989 (Used)- Retina Display Assembly Screen Replacement (Full LCD Top Lid)",
+  "short_description": "<p>Pre-Owned original Retina display assembly for MacBook Pro 13-inch 2018 (A1989).<br data-start=\"300\" data-end=\"303\" />Complete screen replacement with LCD, backlight, and housing for accurate fit and performance.</p>\n<p><b>Note: </b> That is 100% genuine screen, pulled out from other device(Used &#8211; mint condition)</p>\n",
+  "description": "<p>This is an original used (pulled-out) display assembly designed specifically for the MacBook Pro 13-inch 2018 model A1989. It is a complete top lid unit, meaning the LCD panel, backlight, front glass, and outer housing are all pre-assembled together.</p>\n<p>This type of replacement is typically required when the screen is cracked, showing lines, dim backlight, or display failure. Since Apple uses a fully laminated Retina display, individual layers are not replaceable separately, making a full assembly the correct repair solution.</p>\n<p>Being an original pulled part, it maintains proper color accuracy, brightness levels, and compatibility with macOS features. It also ensures correct hinge alignment and cable fitting, which is critical in A1989 models.</p>\n<p>This replacement is suitable for technicians or users performing full screen assembly swaps. Installation requires technical expertise due to the compact internal design of the MacBook Pro.</p>\n<p>The display matches original specifications including resolution and panel type, ensuring consistent visual output after replacement.</p>\n<h3>Compatibility</h3>\n<ul>\n<li>MacBook Pro 13-inch (2018) – Model A1989 (Four Thunderbolt 3 Ports)</li>\n<li>MacBook Pro 13-inch (2019) – Model A1989 (same display assembly)</li>\n<li>Intel-based MacBook Pro models only</li>\n<li>EMC Numbers: 3214, 3358</li>\n<li>Touch Bar models with four Thunderbolt 3 (USB-C) ports</li>\n</ul>\n<h3>Not Compatible With</h3>\n<ul>\n<li>MacBook Pro 13-inch A1706 (2016–2017 models)</li>\n<li>MacBook Pro A2159 (different internal revisions despite similar size)</li>\n<li>MacBook Pro A2289 / A2251 (2020 models)</li>\n<li>MacBook Air models (all years)</li>\n<li>Apple Silicon MacBooks (M1, M2, M3)</li>\n<li>2-port MacBook Pro variants</li>\n</ul>\n<h3>Technical Specifications</h3>\n<table class=\"specs-table\">\n<tr>\n<td>Product Type</td>\n<td>Retina Display Assembly (Full Top Lid)</td>\n</tr>\n<tr>\n<td>Model Compatibility</td>\n<td>A1989 (Mid 2018 – 2019)</td>\n</tr>\n<tr>\n<td>Screen Size</td>\n<td>13.3-inch</td>\n</tr>\n<tr>\n<td>Resolution</td>\n<td>2560 × 1600 (Retina)</td>\n</tr>\n<tr>\n<td>Display Technology</td>\n<td>IPS LCD</td>\n</tr>\n<tr>\n<td>Assembly Type</td>\n<td>Full Assembly (LCD + Backlight + Glass + Housing)</td>\n</tr>\n<tr>\n<td>Ports Required</td>\n<td>Compatible with USB-C / Thunderbolt 3 MacBook logic board</td>\n</tr>\n<tr>\n<td>Color Options</td>\n<td>Space Gray / Silver (depends on unit)</td>\n</tr>\n<tr>\n<td>Condition</td>\n<td>Original Used (Pulled Out)</td>\n</tr>\n</table>\n",
+  "attributes": [
+    {
+      "id": 2,
+      "name": "Color",
+      "slug": "pa_color",
+      "position": 0,
+      "visible": true,
+      "variation": true,
+      "options": [
+        "Space Grey"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Condition",
+      "slug": "pa_condition",
+      "position": 0,
+      "visible": true,
+      "variation": false,
+      "options": [
+        "Used"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Brand",
+      "slug": "pa_brand",
+      "position": 0,
+      "visible": true,
+      "variation": false,
+      "options": [
+        "Apple"
+      ]
+    }
+  ],
+  "type": "variable",
+  "sku": ""
+}

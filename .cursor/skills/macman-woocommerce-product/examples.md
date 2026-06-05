@@ -1,6 +1,14 @@
 # Examples
 
-## Title
+## Display assembly (A1502 — follow template)
+
+See **[display-assembly-template.md](display-assembly-template.md)** and repo `content-a1502-screen-silver.json`.
+
+- **Title:** Original Screen for MacBook Pro 13-inch Late 2013 / Mid 2014 A1502 (Used) - Retina Display Assembly Screen Replacement
+- **Short description:** Pre-Owned + `<b>Note:</b>` genuine pulled-out screen
+- **Sections:** Compatibility → Not Compatible With → Technical Specifications (no Features)
+
+## Generic accessory (WIWU keyboard)
 
 **Before:** `Wiwu Slim Folio Keyboard and Case for iPad 8 i pad 7 2020 [10.2)inch new`  
 

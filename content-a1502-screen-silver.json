@@ -1,0 +1,41 @@
+{
+  "name": "Original Screen for MacBook Pro 13-inch Late 2013 / Mid 2014 A1502 (Used) - Retina Display Assembly Screen Replacement",
+  "type": "variable",
+  "status": "publish",
+  "categories": [{ "id": 39 }, { "id": 27 }],
+  "short_description": "<p>Pre-Owned original Retina display assembly for MacBook Pro 13-inch Late 2013 and Mid 2014 (A1502).<br />\nComplete LCD top lid with panel, backlight, and housing for proper fit.</p>\n<p><b>Note: </b> That is 100% genuine screen, pulled out from other device(Used &#8211; mint condition)</p>\n",
+  "description": "<p>This is an original used (pulled-out) Retina display assembly designed for the MacBook Pro 13-inch Late 2013 and Mid 2014 models (A1502). It is a complete top lid unit that includes the LCD panel, LED backlight, front glass, and integrated camera — ready for direct replacement.</p>\n<p>The MacBook Pro 13″ A1502 uses a high-resolution 2560×1600 Retina IPS display. This full assembly replacement is required when the screen is cracked, showing vertical/horizontal lines, backlight issues, or other display failures. Due to the laminated construction of the Retina panel, individual layer replacement is not feasible.</p>\n<p>As an original part, this unit ensures correct alignment, connector compatibility, and visual performance consistent with Apple’s specifications. Installation should be performed by a trained technician due to the compact internal design of the MacBook Pro.</p>\n<p>This replacement is suitable for Late 2013 and Mid 2014 A1502 models that share the same display design and mounting points. Late 2013 and Mid 2014 A1502 display assemblies are interchangeable; Early 2015 A1502 uses a different display revision and is not compatible.</p>\n<h3>Compatibility</h3>\n<ul>\n<li>MacBook Pro 13-inch (Late 2013) – Model A1502</li>\n<li>MacBook Pro 13-inch (Mid 2014) – Model A1502</li>\n<li>Retina display models with FaceTime HD camera</li>\n<li>Intel-based MacBook Pro only</li>\n</ul>\n<h3>Not Compatible With</h3>\n<ul>\n<li>MacBook Pro 13-inch Early 2015 (A1502 – different display assembly)</li>\n<li>MacBook Pro 13-inch Early 2013 / Late 2012 (A1425)</li>\n<li>MacBook Pro 13-inch 2016 and newer (A1706, A1708, A1989, A2159, A2251, A2289)</li>\n<li>MacBook Pro 15-inch and 16-inch models</li>\n<li>MacBook Air models</li>\n<li>Apple Silicon MacBooks (M-series)</li>\n<li>Individual LCD panels only (this is full assembly)</li>\n</ul>\n<h3>Technical Specifications</h3>\n<table class=\"specs-table\">\n<tr>\n<td>Product Type</td>\n<td>Retina Display Assembly (Full Top Lid)</td>\n</tr>\n<tr>\n<td>Model Compatibility</td>\n<td>A1502 (Late 2013 – Mid 2014)</td>\n</tr>\n<tr>\n<td>Screen Size</td>\n<td>13.3-inch</td>\n</tr>\n<tr>\n<td>Native Resolution</td>\n<td>2560 × 1600 (Retina)</td>\n</tr>\n<tr>\n<td>Display Technology</td>\n<td>IPS LCD with LED Backlight</td>\n</tr>\n<tr>\n<td>Finish</td>\n<td>Glossy</td>\n</tr>\n<tr>\n<td>Color</td>\n<td>Silver</td>\n</tr>\n<tr>\n<td>Condition</td>\n<td>Original Used (Pulled Out)</td>\n</tr>\n</table>\n",
+  "attributes": [
+    {
+      "id": 2,
+      "name": "Color",
+      "visible": true,
+      "variation": true,
+      "options": ["Silver"]
+    },
+    {
+      "id": 3,
+      "name": "display",
+      "visible": true,
+      "variation": false,
+      "options": ["13\""]
+    },
+    {
+      "id": 1,
+      "name": "Condition",
+      "visible": true,
+      "variation": false,
+      "options": ["Used"]
+    },
+    {
+      "id": 10,
+      "name": "Brand",
+      "visible": true,
+      "variation": false,
+      "options": ["Apple"]
+    }
+  ],
+  "default_attributes": [
+    { "id": 2, "name": "Color", "option": "Silver" }
+  ]
+}

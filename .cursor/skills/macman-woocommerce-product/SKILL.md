@@ -5,7 +5,7 @@ description: >-
   FTP for theme/plugin files, and Elementor page builds via elementor-builder skill.
   Use for product copy, specs-table HTML, WooCommerce updates, FTP edits, or
   Elementor page/section changes on macman.ae.
-version: "1.3.0"
+version: "1.4.0"
 ---
 
 # MacMan WooCommerce Product Content
@@ -15,13 +15,14 @@ Playbook for **product title and description** on [macman.ae](https://macman.ae)
 ## On invocation
 
 1. Read **[reference.md](reference.md)** for field rules, HTML structure, and API notes.
-2. For **FTP / theme / plugin / server files**, read **[ftp.md](ftp.md)**.
-3. For **Elementor page/section/layout changes**, use the **`elementor-builder`** skill (see below)—do not improvise Elementor JSON or widget structure without it.
-4. If an example helps, read **[examples.md](examples.md)**.
-5. Research the real product (specs, compatibility) before writing—do not invent numbers.
-6. Save draft JSON (e.g. `content-<slug>.json`) before updating live unless the user says push immediately.
-7. After live updates, note changes in the repo **CHANGELOG.md** (skill folder) if you changed the rules.
-8. Read **[skill-maintenance.md](skill-maintenance.md)** — follow the **ask → update → GitHub → sync** flow when major reusable learnings appear.
+2. For **MacBook / Mac display assemblies (used screens)**, read **[display-assembly-template.md](display-assembly-template.md)** — **required**; do not use the generic Features format below.
+3. For **FTP / theme / plugin / server files**, read **[ftp.md](ftp.md)**.
+4. For **Elementor page/section/layout changes**, use the **`elementor-builder`** skill (see below)—do not improvise Elementor JSON or widget structure without it.
+5. If an example helps, read **[examples.md](examples.md)**.
+6. Research the real product (specs, compatibility) before writing—do not invent numbers.
+7. Save draft JSON (e.g. `content-<slug>.json`) before updating live unless the user says push immediately.
+8. After live updates, note changes in the repo **CHANGELOG.md** (skill folder) if you changed the rules.
+9. Read **[skill-maintenance.md](skill-maintenance.md)** — follow the **ask → update → GitHub → sync** flow when major reusable learnings appear.
 
 ## Skill maintenance (ask before saving permanently)
 
@@ -35,21 +36,26 @@ Do **not** add secrets to the skill. Do **not** update the skill without asking 
 
 ## Title (`name`)
 
+**Display assemblies:** follow **[display-assembly-template.md](display-assembly-template.md)** — “Original … (Used) - Retina Display Assembly Screen Replacement”, **no** `| MacMan Dubai`.
+
+**Other products (accessories, etc.):**
+
 - SEO-first: product name + model/compatibility + category keyword where natural.
-- Fix typos and broken formatting (no odd brackets, no `i pad`, no `[10.2)inch`).
-- End with **`| MacMan Dubai`** for local SEO when it fits (not duplicated awkwardly).
-- Put primary keywords early (product type, device model, size).
+- Fix typos and broken formatting.
+- End with **`| MacMan Dubai`** for local SEO when it fits.
+- Put primary keywords early.
 
 ## Short description
 
-- **One** `<p>...</p>` paragraph.
-- Benefit-led: what it does, who it’s for.
-- Light local SEO: Dubai / UAE when natural.
-- Suitable for shop listing / meta-style snippet.
+**Display assemblies:** two paragraphs — Pre-Owned + complete top lid, then **`<b>Note:</b>`** genuine pulled-out screen (see template).
+
+**Other products:** one `<p>` paragraph, benefit-led, light Dubai/UAE SEO.
 
 ## Full description (required structure)
 
-Use this order:
+**Display assemblies:** Compatibility → Not Compatible With → Technical Specifications (`specs-table`, `<tr><td>` rows). **No Features section.** See **[display-assembly-template.md](display-assembly-template.md)**.
+
+**Other products:**
 
 1. **Intro — 1–2 paragraphs** (`<p>`)
    - What the product is, compatibility, main use cases.
@@ -105,6 +111,14 @@ If the task spans both (e.g. new landing page + product links), start with **ele
 ## Output checklist
 
 Before publishing, confirm:
+
+**Display assembly:**
+
+- [ ] Template in **[display-assembly-template.md](display-assembly-template.md)** followed
+- [ ] Variable product, categories 39 + 27, price on Color variation
+- [ ] Note block in short description
+
+**Other products:**
 
 - [ ] Title clean and SEO-ready with MacMan Dubai where appropriate
 - [ ] Short description is one paragraph in `<p>`
