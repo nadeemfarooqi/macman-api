@@ -12,7 +12,7 @@ const secret = process.env.WOO_CONSUMER_SECRET || '';
 
 if (!url || !key || !secret) {
   console.error('Missing .env: set WOO_URL, WOO_CONSUMER_KEY, WOO_CONSUMER_SECRET');
-  process.exitCode = 1;
+  process.exit(1);
 }
 
 const WooCommerce = new WooCommerceRestApi({
@@ -93,6 +93,46 @@ async function deleteProduct(id, force = false) {
   return data;
 }
 
+/**
+ * List orders (paginated, newest first by default).
+ * @param {Object} [opts] - { page: 1, per_page: 10, status, orderby: 'date', order: 'desc' }
+ * @returns {Promise<{ orders: Array, total: number|null, totalPages: number|null }>}
+ */
+async function getOrders(opts = {}) {
+  const { data, headers } = await WooCommerce.get('orders', {
+    page: opts.page || 1,
+    per_page: opts.per_page ?? 10,
+    orderby: opts.orderby || 'date',
+    order: opts.order || 'desc',
+    ...opts,
+  });
+  return {
+    orders: data,
+    total: headers['x-wp-total'] ? parseInt(headers['x-wp-total'], 10) : null,
+    totalPages: headers['x-wp-totalpages'] ? parseInt(headers['x-wp-totalpages'], 10) : null,
+  };
+}
+
+/**
+ * Get a single order by ID.
+ * @param {number} id - Order ID
+ * @returns {Promise<Object>} Order
+ */
+async function getOrder(id) {
+  const { data } = await WooCommerce.get(`orders/${id}`);
+  return data;
+}
+
+/**
+ * Get the most recent order.
+ * @param {Object} [opts] - Passed to getOrders (e.g. status filter)
+ * @returns {Promise<Object|null>} Latest order or null
+ */
+async function getLatestOrder(opts = {}) {
+  const { orders } = await getOrders({ per_page: 1, ...opts });
+  return orders[0] || null;
+}
+
 module.exports = {
   WooCommerce,
   getProducts,
@@ -101,4 +141,7 @@ module.exports = {
   updateProduct,
   createProduct,
   deleteProduct,
+  getOrders,
+  getOrder,
+  getLatestOrder,
 };

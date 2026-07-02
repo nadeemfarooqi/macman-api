@@ -5,6 +5,8 @@
   "main": "src/woo.js",
   "scripts": {
     "products": "node src/cli-products.js",
+    "orders": "node src/cli-orders.js",
+    "check-order": "node scripts/check-latest-order.js",
     "get": "node src/cli-products.js get",
     "update": "node src/cli-products.js update",
     "create": "node src/cli-products.js create",
